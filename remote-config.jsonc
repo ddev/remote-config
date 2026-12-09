@@ -189,9 +189,6 @@
           "message": "DDEV has built-in support for XHGui for exploring performance issues, thanks to TYPO3 Community sponsorship and @tyler36's long and amazing stewardship though its gestation as an add-on. https://ddev.com/blog/xhgui-feature"
         },
         {
-          "message": "Upsun is a generous sponsor of DDEV! Stop by and thank them at https://upsun.com."
-        },
-        {
           "message": "The Institute for Advanced Study is a major sponsor of DDEV! Stop by and thank them at https://www.ias.edu/."
         },
         {
@@ -300,7 +297,7 @@
           "message": "Maintaining a DDEV add-on? See latest recommended best practices at https://ddev.com/blog/ddev-add-on-maintenance-guide"
         },
         {
-          "message": "Just two people work full-time keeping DDEV running for you! Help keep DDEV finding its way to becoming a sustainable project by supporting at whatever level you can, https://ddev.com/sponsor"
+          "message": "DDEV's sponsorship has had a setback: Upsun's sponsorship ended in December 2026, about $1,160/month. Just two people work full-time keeping DDEV running for you. Help fill the gap by supporting at whatever level you can, https://ddev.com/sponsor"
         },
         {
           "message": "DDEV is governed by a Board of Directors, see https://ddev.com/blog/board-of-directors-established/ - all of them appreciate your input, support, guidance!"
