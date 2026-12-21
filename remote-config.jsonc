@@ -237,7 +237,7 @@
           "message": "Full detail about current sponsorship situation is at https://github.com/ddev/sponsorship-data"
         },
         {
-          "message": "Organizations that donate $1000/month or more to the DDEV Foundation get their own special thank-you as a tip-of-the-day! Your organization can be here."
+          "message": "Organizations that donate $500/month or more to the DDEV Foundation get their own special thank-you as a tip-of-the-day! Your organization can be here."
         },
         {
           "message": "There are more than 400 great questions and answers about DDEV on Stack Overflow, see https://stackoverflow.com/tags/ddev"
